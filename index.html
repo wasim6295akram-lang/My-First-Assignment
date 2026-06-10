@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Zylker Electronics Hub</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #ffff;
+        }
+
+        .invoice {
+            width: 900px;
+            /* height: 1470px; */
+            margin: 30px auto;
+            background: white;
+
+        }
+
+        .header {
+            height: 120px;
+        }
+
+        .company {
+            font-size: 25px;
+            font-weight: bold;
+            margin: 10px;
+        }
+
+        p {
+            margin: 0 10px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        td,
+        th {
+            border: 4px solid rgb(0, 0, 0);
+            text-transform: capitalize;
+            margin: 10px;
+            padding: 20px;
+            /* text-align: center; */
+
+        }
+
+        .center {
+            text-align: center;
+            /* font-size: 10px; */
+        }
+
+        .fast {
+            padding: 20px;
+
+        }
+
+        .bill {
+            padding: 20px;
+        }
+
+        h2,
+        h3 {
+            /* text-align: center; */
+            text-transform: capitalize
+        }
+
+        .center {
+            text-align: center;
+            font-size: 20px;
+        }
+
+        .right {
+            text-align: center;
+            font-size: 30px;
+        }
+
+        .invoice-text {
+            height: 250px;
+            text-align: center;
+            font-size: 60px;
+            font-weight: bold;
+
+        }
+    </style>
+</head>
+
+<body>
+    <div class="invoice">
+        <table>
+            <tr>
+                <td colspan="5" class="header">
+                    <div class="company">
+                        <h2>Zylker Electronics Hub</h2>
+                    </div>
+                    <p>Northern Street,<br />
+                        Greater South Avenue,<br />
+                        New York, <br />New York 10001,<br />
+                        U.S.A.</p>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2" class="fast">
+                    <b>invoice</b> :ind-00128 <br />
+                    <b>invoice data</b>:5th august ,2006 <br />
+                    <b>terms</b> :due on recipt <br />
+                    <b>due data</b> : 19.01.2005
+                </td>
+                <td colspan="3"></td>
+            </tr>
+            <tr>
+                <th colspan="2">bill to</th>
+                <th colspan="3">ship to</th>
+            </tr>
+            <tr>
+                <td colspan="2" class="bill">
+                    <h3>Ms. mary D. dunton</h3>
+                    1324 hinkle lake road <br />
+                    needham <br />
+                    02192 main
+                </td>
+                <td colspan="3" class="bill">
+                    1324 hinkle lake road <br />
+                    needham <br />
+                    02192 main
+                </td>
+            </tr>
+            <!-- table  -->
+            <tr>
+                <th>#</th>
+                <th>item description</th>
+                <th>qty</th>
+                <th>rate</th>
+                <th>amount</th>
+            </tr>
+            <tr>
+                <td class="center">1</td>
+                <td>camera <br>
+                    <h5>DSLR Camera with Advance Shooting Capabilities</h5>
+                </td>
+                <br />
+                <td class="center">1.00</td>
+                <td class="center">$899.00</td>
+                <td class="center">899.00</td>
+            </tr>
+            <tr>
+                <td class="center">2</td>
+                <td>fitness tracker <br>
+                    <h5>Activity tracker with heart rate monitoring Capabilities</h5>
+                </td>
+                <br />
+
+                <td class="center">1.00</td>
+                <td class="center">$129.00</td>
+                <td class="center">$129.00</td>
+            </tr>
+            <tr>
+                <td class="center">3</td>
+                <td>laptop <br>
+                    <h4>Lightweight laptop with powerful processor</h4>
+                </td>
+                <br />
+
+                <td class="center">1.00</td>
+                <td class="center">$1,199.00</td>
+                <td class="center">$1,199.00</td>
+            </tr>
+            <tr>
+                <td colspan="4" class="center"><b>sub total</b></td>
+                <td class="right"><b>$2,227.00</b></td>
+            </tr>
+            <tr>
+                <td colspan="5" class="invoice-text">invoice</td>
+            </tr>
+    </div>
+    </table>
+</body>
+
+</html>
